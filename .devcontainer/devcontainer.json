@@ -7,6 +7,11 @@
     "storage": "32gb"
   },
   "remoteUser": "vscode",
+  "features": {
+    "ghcr.io/devcontainers/features/sshd:1": {
+      "version": "latest"
+    }
+  },
   "containerEnv": {
     "LAB_KOK": "${containerWorkspaceFolder}",
     "SPARK_CONF_DIR": "${containerWorkspaceFolder}/.lab/spark",
